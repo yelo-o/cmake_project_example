@@ -1,6 +1,7 @@
 cmake_minimum_required(VERSION 4.3.0)
 
 set(PROJECT_NAME cmake_project_example)
+add_compile_options(/utf-8)
 set(CMAKE_CXX_STANDARD 17) # 11 14 17
 
 project(${PROJECT_NAME})
